@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rairin Recorder</string>
+    <string name="scaffold_status">Rairin Recorder rebuilt\nInitial application scaffold</string>
+</resources>
